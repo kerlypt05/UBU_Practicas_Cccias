@@ -10,6 +10,7 @@ Prof. Kerly Palacios · Departamento de Biotecnología y Ciencias de los Aliment
 |---|---|---|---|
 | 1 | Análisis de la miga (aplicativo de Colab) | PR-3 · Bizcochos de espuma | `pr3-miga/` |
 | 2 | Simulación teórica vs datos experimentales (simulador) | PR-3 · Bizcochos de espuma | `pr3-espumas/` |
+| 1 | Aplicativo de panificación: análisis de la miga (Colab) | Práctica 1 · Panificación (6741) | `p1-pan-miga/` |
 
 El material de apoyo a las clases teóricas está en otro espacio, con su propia clave: https://kerlypt05.github.io/UBU_Docencia_Ccias/
 
@@ -18,6 +19,7 @@ El material de apoyo a las clases teóricas está en otro espacio, con su propia
 - Cada recurso tiene su carpeta con una página de acceso (`index.html`); el simulador, además, `simulador.html`. La guía del aplicativo de miga (PDF) y el libro de registro (Excel) van dentro de su página de acceso.
 - Las páginas están **cifradas** (AES-256-GCM con clave derivada por PBKDF2). Las fuentes en claro se conservan fuera del repositorio.
 - El código del aplicativo de miga (`pr3-miga/aplicativo_analisis_alveolar_PR3.py`), su cuaderno de Colab y `version.json` quedan **abiertos**: el cuaderno los descarga desde aquí al ejecutarse.
+- El aplicativo de panificación (`p1-pan-miga/`) es un cuaderno autónomo, con todo el código dentro y **abierto**: la tarjeta del panel lo abre directamente en Colab, sin página de acceso propia, guía ni libro de registro. Para actualizarlo basta con sustituir el `.ipynb` (mismo nombre). Versión publicada: P1-1.0 (15/12/2026).
 - `assets/logo_ubu.png`: logo de la Universidad de Burgos.
 
 ## Mantenimiento
