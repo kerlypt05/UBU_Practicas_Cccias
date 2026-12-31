@@ -132,7 +132,7 @@ def cifrar(texto, clave):
 TEMAS = {"rojo": ("#c00000", "#8f1d1d"), "azul": ("#1d4f91", "#133a6c")}
 
 
-def puerta(texto, clave, raiz="", tema="rojo", materia="Panificación y Pastelería (9057)"):
+def puerta(texto, clave, raiz="", tema="rojo", materia="Panificación, batidos y masas (Cereales)"):
     m = re.search(r"<title>(.*?)</title>", texto, re.S)
     titulo = html.escape(html.unescape(m.group(1).strip())) if m else "Recurso de la asignatura"
     datos = json.dumps(cifrar(texto, clave), separators=(",", ":"))
@@ -147,7 +147,7 @@ def main():
     ap.add_argument("--salida", required=True, help="carpeta del repositorio")
     ap.add_argument("--clave", required=True, help="clave común de acceso")
     ap.add_argument("--tema", choices=sorted(TEMAS), default="rojo", help="color de la puerta: rojo (docencia) o azul (prácticas)")
-    ap.add_argument("--materia", default="Panificación y Pastelería (9057)", help="nombre que muestra la pantalla de acceso")
+    ap.add_argument("--materia", default="Panificación, batidos y masas (Cereales)", help="nombre que muestra la pantalla de acceso")
     a = ap.parse_args()
     n = 0
     for raiz, carpetas, archivos in os.walk(a.fuentes):
