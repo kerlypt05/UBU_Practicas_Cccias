@@ -1,6 +1,6 @@
 # Prácticas de Panificación, batidos y masas (Cereales) · Universidad de Burgos
 
-Herramientas para las prácticas de laboratorio del Grado en Ciencias Gastronómicas.
+Herramientas para las prácticas de laboratorio.
 
 Prof. Kerly Palacios · Departamento de Biotecnología y Ciencias de los Alimentos
 

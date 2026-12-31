@@ -4,6 +4,8 @@ La versión vigente es la que figura en `version.json`. El cuaderno de Colab des
 
 ## 1.1 · 06/11/2026
 
+- 31/12/2026: el nombre de la asignatura pasa a «Panificación, batidos y masas (Cereales)», sin código, para usar el aplicativo con distintos grupos. El análisis no cambia.
+
 **Comparación entre grupos.** Se retira la discriminación por significación estadística. Con tres réplicas de una sola pieza por grupo no cabe una prueba de hipótesis que merezca ese nombre, y declarar «significativo / no significativo» induce a leer la práctica como un experimento de inferencia que no es. En su lugar:
 
 - Desaparecen el ANOVA, el Tukey HSD, las letras de agrupación y los veredictos «diferencia sólida / indicio / no se puede afirmar».

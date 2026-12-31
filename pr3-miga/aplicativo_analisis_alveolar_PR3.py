@@ -1,10 +1,10 @@
-# Aplicativo de análisis alveolar de miga · PR-3 · Panificación y Pastelería (9057) · Universidad de Burgos
+# Aplicativo de análisis alveolar de miga · PR-3 · Panificación, batidos y masas (Cereales) · Universidad de Burgos
 # Versión 1.0 · 23/10/2026 · Código abierto: https://github.com/kerlypt05/UBU_Practicas_Cccias/tree/main/pr3-miga
 # Este archivo lo descarga y ejecuta el cuaderno de Colab de la misma carpeta.
 
 # ============================================================
 #  APLICATIVO DE ANÁLISIS ALVEOLAR DE MIGA
-#  PR-3 · Bizcochos de espuma · Panificación y Pastelería (UBU 9057)
+#  PR-3 · Bizcochos de espuma · Panificación, batidos y masas (Cereales)
 #  Prof. Kerly Palacios · Universidad de Burgos
 #
 #  Código abierto: puede leerse, copiarse y modificarse libremente.
@@ -14,8 +14,8 @@
 #    · validación por blanco control (cartulina gris)
 #    · validación por réplicas (CV y controles de plausibilidad)
 #    · comparación entre piezas por no solapamiento de recorridos
-#  Referencias de diseño: 9057_PR3_P4_manual_profesor_v1 §7,
-#  9057_PR3_P0_arquitectura_v2 §4, 9057_PR3_revision_tecnica_v1 §4.
+#  Referencias de diseño: PR3_P4_manual_profesor_v1 §7,
+#  PR3_P0_arquitectura_v2 §4, PR3_revision_tecnica_v1 §4.
 # ============================================================
 import os, glob, json, zipfile, warnings, itertools
 import cv2
@@ -2025,7 +2025,7 @@ def contenido_ficha(muestra, tabla, res, dg, opciones, avisos, figs, fecha):
 
     B = []
     B.append(("titulo", "FICHA TÉCNICA DE ANÁLISIS ALVEOLAR DE MIGA",
-              f"Práctica {PRACTICA} · Panificación y Pastelería · Muestra {muestra}"))
+              f"Práctica {PRACTICA} · Panificación, batidos y masas (Cereales) · Muestra {muestra}"))
     B.append(("kv", ident))
     B.append(("h", "Resumen de resultados"))
     B.append(("kpi", kpi))
@@ -2674,7 +2674,7 @@ def reporte_hoja_d_pdf(ruta, reg, blanco, grupos=None, comparar=True):
             flujo += bloque
     doc_ = BaseDocTemplate(ruta, pagesize=landscape(A4), leftMargin=mx, rightMargin=mx, topMargin=2.2 * cm,
                            bottomMargin=1.5 * cm, title="Reporte de resultados · Miga", author=AUTORIA[1],
-                           creator="Aplicativo de análisis alveolar · UBU", subject="Panificación y Pastelería (9057)")
+                           creator="Aplicativo de análisis alveolar · UBU", subject="Panificación, batidos y masas (Cereales)")
     doc_.addPageTemplates([PageTemplate(id="p", frames=[Frame(mx, 1.5 * cm, util, H_ - 3.7 * cm, id="f",
                                                               leftPadding=0, rightPadding=0, topPadding=0,
                                                               bottomPadding=0)], onPage=pagina)])
@@ -2868,7 +2868,7 @@ def _cabecera():
     return ("<div style='background:linear-gradient(90deg,#1c5cab,#2a78d6);color:#ffffff;border-radius:10px;"
             "padding:16px 20px;margin:4px 0 12px'><div style='font-size:22px;font-weight:700;color:#ffffff'>"
             f"Análisis alveolar de miga · {PRACTICA}</div><div style='font-size:13px;color:#e8f0fb;margin-top:2px'>"
-            "Bizcochos de espuma · Panificación y Pastelería · área alveolar, densidad y tamaños de 3 réplicas, "
+            "Bizcochos de espuma · Panificación, batidos y masas (Cereales) · área alveolar, densidad y tamaños de 3 réplicas, "
             "con validación por blanco control y por réplicas</div></div>")
 
 
