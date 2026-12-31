@@ -57,7 +57,7 @@ PUERTA = """<!doctype html>
   <img class="logo" src="__RAIZ__assets/logo_ubu.png" alt="Universidad de Burgos" width="640" height="244">
   <p class="prof">Prof. Kerly Palacios</p>
   <h1>__TITULO__</h1>
-  <p>Panificación y Pastelería (9057). Acceso con la clave publicada en UBUVirtual.</p>
+  <p>__MATERIA__. Acceso con la clave publicada en UBUVirtual.</p>
   <form id="f" autocomplete="on">
     <label for="clave">Clave de acceso</label>
     <input type="password" id="clave" name="password" autocomplete="current-password" required>
@@ -132,13 +132,13 @@ def cifrar(texto, clave):
 TEMAS = {"rojo": ("#c00000", "#8f1d1d"), "azul": ("#1d4f91", "#133a6c")}
 
 
-def puerta(texto, clave, raiz="", tema="rojo"):
+def puerta(texto, clave, raiz="", tema="rojo", materia="Panificación y Pastelería (9057)"):
     m = re.search(r"<title>(.*?)</title>", texto, re.S)
     titulo = html.escape(html.unescape(m.group(1).strip())) if m else "Recurso de la asignatura"
     datos = json.dumps(cifrar(texto, clave), separators=(",", ":"))
     p, o = TEMAS[tema]
     html_ = PUERTA.replace("--red:#c00000;--red-dark:#8f1d1d;", f"--red:{p};--red-dark:{o};")
-    return html_.replace("__TITULO__", titulo).replace("__RAIZ__", raiz).replace("__DATOS__", datos)
+    return html_.replace("__TITULO__", titulo).replace("__RAIZ__", raiz).replace("__MATERIA__", html.escape(materia)).replace("__DATOS__", datos)
 
 
 def main():
@@ -147,6 +147,7 @@ def main():
     ap.add_argument("--salida", required=True, help="carpeta del repositorio")
     ap.add_argument("--clave", required=True, help="clave común de acceso")
     ap.add_argument("--tema", choices=sorted(TEMAS), default="rojo", help="color de la puerta: rojo (docencia) o azul (prácticas)")
+    ap.add_argument("--materia", default="Panificación y Pastelería (9057)", help="nombre que muestra la pantalla de acceso")
     a = ap.parse_args()
     n = 0
     for raiz, carpetas, archivos in os.walk(a.fuentes):
@@ -160,7 +161,7 @@ def main():
             with open(os.path.join(raiz, nom), encoding="utf-8") as f:
                 texto = f.read()
             with open(dest, "w", encoding="utf-8") as f:
-                f.write(puerta(texto, a.clave, "../" * rel.replace(os.sep, "/").count("/"), a.tema))
+                f.write(puerta(texto, a.clave, "../" * rel.replace(os.sep, "/").count("/"), a.tema, a.materia))
             print("cifrada:", rel); n += 1
     print(f"{n} páginas cifradas.")
 
