@@ -1,4 +1,4 @@
-# Prácticas de Panificación y Pastelería (9057) · Universidad de Burgos
+# Prácticas de Panificación, batidos y masas (Cereales) · Universidad de Burgos
 
 Herramientas para las prácticas de laboratorio del Grado en Ciencias Gastronómicas.
 
@@ -11,7 +11,7 @@ Prof. Kerly Palacios · Departamento de Biotecnología y Ciencias de los Aliment
 | | Prácticas Cereales: portada y cuatro páginas interactivas (panificación; masa corta, choux y hojaldre; batidos; pasta fresca) | Panificación, batidos y masas (Cereales) | `practicas-cereales/` |
 | 1 | Análisis de la miga (aplicativo de Colab) | PR-3 · Bizcochos de espuma | `pr3-miga/` |
 | 2 | Simulación teórica vs datos experimentales (simulador) | PR-3 · Bizcochos de espuma | `pr3-espumas/` |
-| 1 | Aplicativo de panificación: análisis de la miga (Colab) | Práctica 1 · Panificación (6741) | `p1-pan-miga/` |
+| 1 | Aplicativo de panificación: análisis de la miga (Colab) | Práctica 1 · Panificación | `p1-pan-miga/` |
 
 El material de apoyo a las clases teóricas está en otro espacio, con su propia clave: https://kerlypt05.github.io/UBU_Docencia_Ccias/
 
